@@ -18,3 +18,4 @@ jobs:
       - name: Display Completion Message
         run: echo "Pipeline Executed Successfully"
         name: Invalid command
+        run: ABCXYZ
